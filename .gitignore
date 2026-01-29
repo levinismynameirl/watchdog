@@ -1,0 +1,33 @@
+# Build
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+Makefile
+cmake_install.cmake
+*.a
+*.o
+*.dylib
+
+# Executables
+watchdog
+watchdogd
+!src/
+
+# IDE
+.idea/
+.vscode/
+*.xcodeproj/
+*.xcworkspace/
+.DS_Store
+
+# Data files
+*.db
+*.log
+*.pid
+
+# Temporary
+*.swp
+*.swo
+*~
+.cache/
